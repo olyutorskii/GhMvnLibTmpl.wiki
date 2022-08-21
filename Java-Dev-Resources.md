@@ -1,0 +1,5 @@
+* [Java Software](https://www.oracle.com/java/)
+* [Adoptium](https://adoptium.net/)
+* [NetBeans](https://netbeans.apache.org/)
+* [JCP](https://jcp.org/en/home/index)
+* [Java Language and Virtual Machine Specifications](https://docs.oracle.com/javase/specs/)
